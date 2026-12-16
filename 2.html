@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+
+	<div class="rick" style="width: 300px; height: 200px; background-size: 100%  100%">
+		<h1 class="hp_r"></h1>
+		
+	</div>
+	<div class="enemy" style="width: 300px; height: 200px; background-size: 100%  100%">
+		<h1 class="hp_e"></h1>
+	</div>
+	<script type="">
+	//Есть функция при которой Rick атакует Enemy. Вызывай функцию в консоли
+
+	let rick = document.querySelector(".rick");
+	let enemy = document.querySelector(".enemy");
+
+	let hp_r = document.querySelector(".hp_r");
+	let hp_e = document.querySelector(".hp_e");
+
+
+	let user = {
+		name : "Rick",
+		url : "url(img/rick.png)",
+		hp : 100,
+		dmg : 20
+
+	}
+
+	let user2 = {
+		name : "Enemy",
+		url : "url(img/enem.jpg)",
+		hp : 100,
+		dmg : 80		
+	}
+function ataca() {
+	alert("Рик атакует врага")
+	user2.hp = user2.hp - user.dmg;
+	hp_e.innerHTML  = user2.hp;
+
+
+}
+
+	rick.style.backgroundImage = user.url;
+	enemy.style.backgroundImage = user2.url;
+
+	hp_r.innerHTML = user.hp;
+	hp_e.innerHTML = user2.hp;
+
+
+
+
+
+
+</script>
+</body>
+</html>

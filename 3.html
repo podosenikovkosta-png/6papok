@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+
+	<div class="rick" style="width: 300px; height: 200px; background-size: 100%  100%">
+		<h1 class="hp_r"></h1>
+		<h1 >Атака <span class="att_r"></span></h1>
+	</div>
+	<div class="enemy" style="width: 300px; height: 200px; background-size: 100%  100%">
+		<h1 class="hp_e"></h1>
+		<h1 >Атака <span class="att_e"></span></h1>
+	</div>
+	<script type="">
+	//Выведи на сайт силу атаки Рика и врага. Каждый раз при обновлении страницы у них рандомные показатели атаки
+
+	let rick = document.querySelector(".rick");
+	let enemy = document.querySelector(".enemy");
+
+	let hp_r = document.querySelector(".hp_r");
+	let hp_e = document.querySelector(".hp_e");
+
+let att_r = document.querySelector(".att_r");
+let att_e = document.querySelector(".att_e");
+
+	let user = {
+		name : "Rick",
+		url : "url(img/rick.png)",
+		hp : 100,
+		dmg : 20
+
+	}
+
+	let user2 = {
+		name : "Enemy",
+		url : "url(img/enem.jpg)",
+		hp : 100,
+		dmg : 30		
+	}
+
+	rick.style.backgroundImage = user.url;
+	enemy.style.backgroundImage = user2.url;
+
+	hp_r.innerHTML = user.hp;
+	hp_e.innerHTML = user2.hp;
+
+	let rand =Math.random()*100;
+			let round = Math.round(rand);
+
+
+	let rand1 =Math.random()*100;
+			let round1 = Math.round(rand1);
+
+ 
+att_r.innerHTML = round;
+att_e.innerHTML = round1;
+
+// что за обьекты 
+// сначала разобрать объект поэтапно
+
+
+//отдельно get random
+
+
+
+
+</script>
+</body>
+</html>
